@@ -20,11 +20,11 @@ android {
         // Android Gradle plugin is moved up; the compiler checks the same thing.
         disable += "Instantiatable"
     }
-    namespace = "com.opentune.tv"
+    namespace = "com.neptune.tv"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.opentune.tv"
+        applicationId = "com.neptune.tv"
         // Android 8.0, the same floor as :core.
         minSdk = 26
         targetSdk = 36

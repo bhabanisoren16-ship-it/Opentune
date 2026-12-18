@@ -56,8 +56,8 @@ with tempfile.TemporaryDirectory() as directory:
     gradle = (ROOT / 'app/build.gradle.kts').read_text()
     assert manifest['versionName'] == re.search(r'versionName = "([^"]+)"', gradle)[1]
     assert manifest['versionCode'] == int(re.search(r'versionCode = (\d+)', gradle)[1])
-    assert manifest['packageName'] == 'com.opentune'
-    recipe = (output / 'fdroid/com.opentune.yml').read_text()
+    assert manifest['packageName'] == 'com.neptune'
+    recipe = (output / 'fdroid/com.neptune.yml').read_text()
     assert '@COMMIT@' not in recipe and '@VERSION@' not in recipe and '@VERSION_CODE@' not in recipe
     assert 'a' * 40 in recipe and 'unsignedRelease=true' in recipe and 'universalOnly=true' in recipe
     assert (output / 'PUBLISHING.md').is_file()
